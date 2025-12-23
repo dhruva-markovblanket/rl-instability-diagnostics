@@ -1,0 +1,5 @@
+
+{
+  "name": "RL-Instability-Lab",
+  "description": "A research-grade diagnostic simulator for analyzing policy oscillation, reward delays, and credit assignment failures in non-Markovian RL environments."
+}
